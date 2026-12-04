@@ -83,6 +83,8 @@ Uso nell'HTML (app Tipo B, nel `<head>` di `src/Recap_FTC_VNN.html` di AppLavoro
 - `favicon.ico`: 16, 32, 48 e 64 px
 - `recapsupervisor-favicon-32.png`, `recapsupervisor-favicon-64.png`: solo cartellina e avatar, senza fondo, per la scheda del browser
 
+Dalla V22 anche il logo in testata dell'app è `recapsupervisor-icon.svg`, resa a 160 px e incorporata nell'HTML come data URI.
+
 Uso nell'HTML (app Tipo B, nel `<head>` di `src/Recap_Supervisor_VN.html` di AppLavoro-RecapSupervisor, dalla V20):
 
 ```html
