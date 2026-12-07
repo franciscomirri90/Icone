@@ -91,4 +91,20 @@ Uso nell'HTML (app Tipo B, nel `<head>` di `src/Recap_Supervisor_VN.html` di App
 <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/franciscomirri90/Icone/main/recapsupervisor/recapsupervisor-favicon-64.png">
 ```
 
+### eventioutlook/ (Eventi Outlook)
+- `eventioutlook-icon.svg`: icona completa (foglio di calendario con gli anelli, la piega di una busta, cioè la mail che crea l'evento, e una riga d'agenda con l'evento arancio, su fondo cobalto come l'app)
+- `eventioutlook-mark.svg`: solo il foglio, con bordo scuro e senza fondo
+- `eventioutlook-icon-32.png`, `-64.png`, `-192.png`, `-512.png`: PNG ricavati dall'SVG
+- `favicon.ico`: 16, 32, 48 e 64 px
+- `eventioutlook-favicon-32.png`, `eventioutlook-favicon-64.png`: solo il foglio, senza fondo, per la scheda del browser
+
+Anche il logo in testata dell'app è `eventioutlook-icon.svg`, incorporata nell'HTML.
+
+Uso in Apps Script (`Code.gs` di AppLavoro-EventiOutlook, dalla v1.1.0):
+
+```js
+const ICONA_URL = 'https://raw.githubusercontent.com/franciscomirri90/Icone/main/eventioutlook/eventioutlook-favicon-64.png';
+// doGet: .setFaviconUrl(ICONA_URL)
+```
+
 Non rinominare né spostare i file usati dalle app: l'URL è scritto nel loro codice.
