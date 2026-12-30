@@ -107,4 +107,14 @@ const ICONA_URL = 'https://raw.githubusercontent.com/franciscomirri90/Icone/main
 // doGet: .setFaviconUrl(ICONA_URL)
 ```
 
+### controllogestione/ (Controllo di Gestione)
+- `controllogestione-icon.svg`: icona completa (tre colonne crescenti divise tra ore su ticket, azzurro, e non su ticket, viola, come nei grafici dell'app, con un orologio, su fondo blu notte)
+- `controllogestione-mark.svg`: solo colonne e orologio, senza fondo
+- `controllogestione-icon-32.png`, `-64.png`, `-192.png`, `-512.png`: PNG ricavati dall'SVG
+- `favicon.ico`: 16, 32, 48 e 64 px
+- `controllogestione-favicon-32.png`, `controllogestione-favicon-64.png`: solo colonne e orologio, senza fondo, per la scheda del browser
+
+Uso nell'HTML (app Tipo B, AppLavoro-ControlloDiGestione, dalla V85): logo in testata e nel PDF (`-icon-192.png`) e icona
+della scheda (`-favicon-64.png`) sono incorporati nel file, non letti da questo indirizzo.
+
 Non rinominare né spostare i file usati dalle app: l'URL è scritto nel loro codice.
